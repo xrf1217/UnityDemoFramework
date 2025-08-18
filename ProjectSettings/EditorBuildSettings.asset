@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/TestScope.unity
+    path: Assets/Scenes/Tset/TestScope.unity
     guid: 7c2691b888175aa43a1d43e4a64fa089
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 7e8732156a9b7474cbed53d8442f90d0, type: 2}

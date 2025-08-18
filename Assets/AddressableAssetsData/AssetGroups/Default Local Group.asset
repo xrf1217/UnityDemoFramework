@@ -32,6 +32,26 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2446575fb805eb40ba3fd5c3d8cb97d
+    m_Address: Assets/Res/Fonts/DENG.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d536d0377e40e5468d743e96ebf9773
+    m_Address: Assets/Res/Fonts/DENGB.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9ad73117d8524a40a77f793443638d0
+    m_Address: Assets/Res/Fonts/DENGL.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb3a8c178c9d51a4ab21c8915041b11d
+    m_Address: Assets/Res/Fonts/STXINWEI.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 23b6213dc72ef41418693ddffc5c0b34, type: 2}
   m_SchemaSet:
