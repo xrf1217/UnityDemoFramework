@@ -41,3 +41,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 4163120017
+    locked: 0
+  - name: UI
+    uniqueID: 2295869493
+    locked: 0
+  - name: UIPopup
+    uniqueID: 720507467
+    locked: 0
+  - name: UITop
+    uniqueID: 2517097383
+    locked: 0
+  - name: Effects
+    uniqueID: 3751672779
+    locked: 0
