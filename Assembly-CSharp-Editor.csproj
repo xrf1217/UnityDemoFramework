@@ -790,14 +790,14 @@
     <Reference Include="Unity.VisualScripting.Core">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
     </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
-    </Reference>
     <Reference Include="Unity.VisualScripting.Core.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Rider.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
     </Reference>
     <Reference Include="UniTask.Linq">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UniTask.Linq.dll</HintPath>
@@ -829,11 +829,11 @@
     <Reference Include="Unity.PlasticSCM.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.Addressables.Editor">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
-    </Reference>
     <Reference Include="Unity.AI.Navigation.Updater">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables.Editor">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.VisualScripting.State.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
@@ -853,14 +853,14 @@
     <Reference Include="Unity.VisualScripting.State">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.VSCode.Editor">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
+    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ScriptableBuildPipeline.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.ScriptableBuildPipeline.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
+    <Reference Include="Unity.VSCode.Editor">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Addressables">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.dll</HintPath>
@@ -871,9 +871,17 @@
       <Project>{5620fb03-1d25-2454-624c-ad3996b1095c}</Project>
       <Name>Assembly-CSharp</Name>
     </ProjectReference>
+    <ProjectReference Include="LoopScrollRect.Runtime.csproj">
+      <Project>{dde821b9-1617-e4bf-158f-330e14478574}</Project>
+      <Name>LoopScrollRect.Runtime</Name>
+    </ProjectReference>
     <ProjectReference Include="Sirenix.OdinInspector.Modules.Unity.Addressables.csproj">
       <Project>{257ddf18-25d5-84e7-ebe8-f4930d81cf30}</Project>
       <Name>Sirenix.OdinInspector.Modules.Unity.Addressables</Name>
+    </ProjectReference>
+    <ProjectReference Include="LoopScrollRect.Editor.csproj">
+      <Project>{99c2791e-e264-fb5b-f1b5-8e4d23e0c717}</Project>
+      <Name>LoopScrollRect.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="DOTween.Modules.csproj">
       <Project>{8d41ef50-5a01-80c0-64f3-7e6b575cf53d}</Project>

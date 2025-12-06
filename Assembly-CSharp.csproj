@@ -45,22 +45,44 @@
     <Analyzer Include="E:\Unity\Install\Editor\Install\2022.3.55f1c1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback2.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\RedPointNode.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback_Custom.cs" />
     <Compile Include="Assets\Scripts\Utils\BehaviourTrees.cs" />
+    <Compile Include="Assets\Scripts\Test\TestSampleObjPool.cs" />
     <Compile Include="Assets\Scripts\Utils\Scope.cs" />
+    <Compile Include="Assets\Scripts\Test\TestScrollView.cs" />
     <Compile Include="Assets\Scripts\Test\TestInputManager.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\LoopListBankBase.cs" />
     <Compile Include="Assets\Scripts\Test\BehaviourTreesTest.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\SimpleObjPool.cs" />
     <Compile Include="Assets\Scripts\Utils\EventManager.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\InitOnStartMulti.cs" />
     <Compile Include="Assets\Scripts\Test\MathTest.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\UI_ControlScene.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\ScrollViewEditor.cs" />
     <Compile Include="Assets\Scripts\Test\ChangeClickCount.cs" />
     <Compile Include="Assets\Scripts\Test\TestEventManager.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback3.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\ScrollPage.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\ScrollAdapter.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\SizeHelper.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\InitOnStart.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\UI_ControlData.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallbackBase.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\RedPointSystem.cs" />
+    <Compile Include="Assets\Scripts\DebugTools\GCMonitorPlus.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\RedPointConst.cs" />
     <Compile Include="Assets\Scripts\Utils\MathUtility.cs" />
     <Compile Include="Assets\Scripts\Utils\InputManager.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\SizeHelper2.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\ScrollView.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\CustomListBank.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\BootStart.cs" />
     <Compile Include="Assets\Scripts\Utils\InputMono.cs" />
     <Compile Include="Assets\Scripts\Test\TestScope.cs" />
+    <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback1.cs" />
+    <Compile Include="Assets\Scripts\UI\ScrollView\ScrollGrid.cs" />
     <Reference Include="UnityEngine">
       <HintPath>E:\Unity\Install\Editor\Install\2022.3.55f1c1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>
@@ -751,14 +773,14 @@
     <Reference Include="Unity.VisualScripting.Core">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
     </Reference>
-    <Reference Include="UnityEngine.UI">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
-    </Reference>
     <Reference Include="Unity.VisualScripting.Core.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Rider.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
     </Reference>
     <Reference Include="UniTask.Linq">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\UniTask.Linq.dll</HintPath>
@@ -790,11 +812,11 @@
     <Reference Include="Unity.PlasticSCM.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.Addressables.Editor">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
-    </Reference>
     <Reference Include="Unity.AI.Navigation.Updater">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables.Editor">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.VisualScripting.State.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
@@ -814,23 +836,31 @@
     <Reference Include="Unity.VisualScripting.State">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.VSCode.Editor">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
+    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
     </Reference>
     <Reference Include="Unity.ScriptableBuildPipeline.Editor">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.ScriptableBuildPipeline.Editor.dll</HintPath>
     </Reference>
-    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
-      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
+    <Reference Include="Unity.VSCode.Editor">
+      <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
     </Reference>
     <Reference Include="Unity.Addressables">
       <HintPath>E:\Unity\Item\MyTemplate\UnityTest\Library\ScriptAssemblies\Unity.Addressables.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="LoopScrollRect.Runtime.csproj">
+      <Project>{dde821b9-1617-e4bf-158f-330e14478574}</Project>
+      <Name>LoopScrollRect.Runtime</Name>
+    </ProjectReference>
     <ProjectReference Include="Sirenix.OdinInspector.Modules.Unity.Addressables.csproj">
       <Project>{257ddf18-25d5-84e7-ebe8-f4930d81cf30}</Project>
       <Name>Sirenix.OdinInspector.Modules.Unity.Addressables</Name>
+    </ProjectReference>
+    <ProjectReference Include="LoopScrollRect.Editor.csproj">
+      <Project>{99c2791e-e264-fb5b-f1b5-8e4d23e0c717}</Project>
+      <Name>LoopScrollRect.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="DOTween.Modules.csproj">
       <Project>{8d41ef50-5a01-80c0-64f3-7e6b575cf53d}</Project>
