@@ -1,12 +1,11 @@
 using UnityEngine;
 
-namespace HotfixTest.TestHotfix
+
+public class TestHotfixType
 {
-    class TestHotfixType
+    public void Test()
     {
-        public void Test()
-        {
-            Debug.Log("这是一个HybirdCLR的Type是否有效的脚步");
-        }
+        Debug.Log("这是一个HybirdCLR的Type是否有效的脚步");
+        Debug.Log("让我们来看看他能不能热更");
     }
 }
