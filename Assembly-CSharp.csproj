@@ -48,20 +48,18 @@
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback2.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\RedPointNode.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback_Custom.cs" />
+    <Compile Include="Assets\Scripts\DebugTools\ConsoleToScreen.cs" />
     <Compile Include="Assets\Scripts\Utils\BehaviourTrees.cs" />
     <Compile Include="Assets\Scripts\Test\TestSampleObjPool.cs" />
     <Compile Include="Assets\Scripts\Utils\Scope.cs" />
     <Compile Include="Assets\Scripts\Test\TestScrollView.cs" />
     <Compile Include="Assets\Scripts\Test\TestInputManager.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\LoopListBankBase.cs" />
-    <Compile Include="Assets\Scripts\Test\BehaviourTreesTest.cs" />
     <Compile Include="Assets\Scripts\UI\ScrollView\SimpleObjPool.cs" />
     <Compile Include="Assets\Scripts\Utils\EventManager.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\InitOnStartMulti.cs" />
-    <Compile Include="Assets\Scripts\Test\MathTest.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\UI_ControlScene.cs" />
     <Compile Include="Assets\Scripts\UI\ScrollView\ScrollViewEditor.cs" />
-    <Compile Include="Assets\Scripts\Test\ChangeClickCount.cs" />
     <Compile Include="Assets\Scripts\Test\TestEventManager.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback3.cs" />
     <Compile Include="Assets\Scripts\UI\ScrollView\ScrollPage.cs" />
@@ -78,11 +76,15 @@
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\SizeHelper2.cs" />
     <Compile Include="Assets\Scripts\UI\ScrollView\ScrollView.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\CustomListBank.cs" />
+    <Compile Include="Assets\Scripts\Test\BehaviourTree\BehaviourTreesTest.cs" />
     <Compile Include="Assets\Scripts\Utils\RedPointSystem\BootStart.cs" />
     <Compile Include="Assets\Scripts\Utils\InputMono.cs" />
     <Compile Include="Assets\Scripts\Test\TestScope.cs" />
     <Compile Include="Assets\Import\LoopScrollRect\Samples\Demo\Scripts\ScrollIndexCallback1.cs" />
+    <Compile Include="Assets\HybridCLRGenerate\AOTGenericReferences.cs" />
     <Compile Include="Assets\Scripts\UI\ScrollView\ScrollGrid.cs" />
+    <Compile Include="Assets\Scripts\HotfixTest\LoadDLL.cs" />
+    <None Include="Assets\HybridCLRGenerate\link.xml" />
     <Reference Include="UnityEngine">
       <HintPath>E:\Unity\Install\Editor\Install\2022.3.62f3c1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
     </Reference>

@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DOTween.Modules", "DOTween.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoopScrollRect.Runtime", "LoopScrollRect.Runtime.csproj", "{dde821b9-1617-e4bf-158f-330e14478574}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hotfix", "Hotfix.csproj", "{aefc40f0-ac0c-6301-f00f-cd3f8500d4da}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{4c190484-abd4-b1b1-8b9b-12c1579d88da}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor-firstpass", "Assembly-CSharp-Editor-firstpass.csproj", "{ec2bbd1c-580d-f4b1-4c66-e40f4f212913}"
@@ -34,6 +36,8 @@ Global
 		{8d41ef50-5a01-80c0-64f3-7e6b575cf53d}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{dde821b9-1617-e4bf-158f-330e14478574}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{dde821b9-1617-e4bf-158f-330e14478574}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{aefc40f0-ac0c-6301-f00f-cd3f8500d4da}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{aefc40f0-ac0c-6301-f00f-cd3f8500d4da}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4c190484-abd4-b1b1-8b9b-12c1579d88da}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{4c190484-abd4-b1b1-8b9b-12c1579d88da}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{ec2bbd1c-580d-f4b1-4c66-e40f4f212913}.Debug|Any CPU.ActiveCfg = Debug|Any CPU

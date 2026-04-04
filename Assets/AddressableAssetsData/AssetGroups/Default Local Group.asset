@@ -17,23 +17,8 @@ MonoBehaviour:
     m_SerializedData: []
   m_GUID: df94024b91d3a524e959e551aa8e87db
   m_SerializeEntries:
-  - m_GUID: 8ef928bab85a5fd4d961fc9390aa702d
-    m_Address: Assets/Res/ImageSprite/bg3.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: eee15867b41993b48ad7b71e0098590e
-    m_Address: Assets/Res/ImageSprite/bg1.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 2df4f69f3edf6644fac887fcdf278625
-    m_Address: Assets/Res/ImageSprite/bg2.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: d2446575fb805eb40ba3fd5c3d8cb97d
-    m_Address: Assets/Res/Fonts/DENG.TTF
+  - m_GUID: 19948689d630ff944bd6563cac48a381
+    m_Address: Assets/Res/Animations/fish_4.controller
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -42,113 +27,8 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e9ad73117d8524a40a77f793443638d0
-    m_Address: Assets/Res/Fonts/DENGL.TTF
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: cb3a8c178c9d51a4ab21c8915041b11d
-    m_Address: Assets/Res/Fonts/STXINWEI.TTF
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8364c95b1d5c9384da909c6197dfe41e
-    m_Address: Assets/Res/UISprite/Fishs/4_walk_3.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 10e71d5a3655a7a4f8f144108883b00f
-    m_Address: Assets/Res/UISprite/Fishs/4_death_4.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 022a579b1def95741a8e78f7f2877ed8
-    m_Address: Assets/Res/UISprite/Fishs/4_idel_2.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: dc43d6224c4e45c418e188e768f3a7ae
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_6.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 2db5aca65bdafef4f87335cbb62a29e1
-    m_Address: Assets/Res/UISprite/Fishs/4_idel_4.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 323d8d952af00ff438b8d648108bdf84
-    m_Address: Assets/Res/UISprite/Fishs/4_death_2.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 5d4c7c0324d4df44a932d686c2a0baf4
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_3.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 7ac01076b8e0ad343b11f41317e3132b
-    m_Address: Assets/Res/UISprite/Fishs/4_death_1.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 3bfb92b35ae3f3449be82ec2e1441f73
-    m_Address: Assets/Res/UISprite/Fishs/4_idel_1.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 68a8301863fbc9e4c8caadd5146ce3e6
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_1.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 325ee18f58269c74b9ea8d09458ef13e
-    m_Address: Assets/Res/UISprite/Fishs/4_death_3.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 22f60e6fdcac3de409ce420e58fb54d2
-    m_Address: Assets/Res/UISprite/Fishs/4_death_5.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 3ea94ff387bd6e240863b6ed2d4cd728
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_4.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e5c14fe9613a7da488f167bef7e49d10
-    m_Address: Assets/Res/UISprite/Fishs/4_walk_1.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: f02d6059a5d8e8448b7f74ed90447442
-    m_Address: Assets/Res/UISprite/Fishs/4_walk_2.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 89310a7467f56eb49bec552e3597efa8
-    m_Address: Assets/Res/UISprite/Fishs/4_idel_3.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 2adaa5af1fcc16f43ba905aa3b7d984f
-    m_Address: Assets/Res/UISprite/Fishs/4_death_6.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 5a6febb755197ac4aae7b24e320a9ced
-    m_Address: Assets/Res/UISprite/Fishs/4_walk_4.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: f7c6a7bb2b96dfd4f93f151e3881e5a8
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_5.png
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8189e3933eb2e0349905939b346d80a2
-    m_Address: Assets/Res/UISprite/Fishs/4_attack_2.png
+  - m_GUID: 2df4f69f3edf6644fac887fcdf278625
+    m_Address: Assets/Res/ImageSprite/bg2.png
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -157,8 +37,28 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 19948689d630ff944bd6563cac48a381
-    m_Address: Assets/Res/Animations/fish_4.controller
+  - m_GUID: 8ef928bab85a5fd4d961fc9390aa702d
+    m_Address: Assets/Res/ImageSprite/bg3.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb3a8c178c9d51a4ab21c8915041b11d
+    m_Address: Assets/Res/Fonts/STXINWEI.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2446575fb805eb40ba3fd5c3d8cb97d
+    m_Address: Assets/Res/Fonts/DENG.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9ad73117d8524a40a77f793443638d0
+    m_Address: Assets/Res/Fonts/DENGL.TTF
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eee15867b41993b48ad7b71e0098590e
+    m_Address: Assets/Res/ImageSprite/bg1.png
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -166,5 +66,5 @@ MonoBehaviour:
   m_Settings: {fileID: 11400000, guid: 23b6213dc72ef41418693ddffc5c0b34, type: 2}
   m_SchemaSet:
     m_Schemas:
-    - {fileID: 11400000, guid: c1cbc607416ad844e80d2c92fe6c42a5, type: 2}
     - {fileID: 11400000, guid: 261d93bb9cdf435478c759f506e10bf8, type: 2}
+    - {fileID: 11400000, guid: c1cbc607416ad844e80d2c92fe6c42a5, type: 2}
