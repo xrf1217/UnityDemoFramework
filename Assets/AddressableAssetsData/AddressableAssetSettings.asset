@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: df94024b91d3a524e959e551aa8e87db
   m_currentHash:
     serializedVersion: 2
-    Hash: 57dc0ec406be0918516fc7b92c5e2c24
+    Hash: ee2dec622246a3c563430ae197dc9b8d
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 1
   m_BundleLocalCatalog: 0
@@ -45,8 +45,9 @@ MonoBehaviour:
   m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
   m_GroupAssets:
   - {fileID: 11400000, guid: e92a5bca82f28014ba1af2ef7086c7e5, type: 2}
+  - {fileID: 11400000, guid: f4896202c0c448045829c8e12205c903, type: 2}
+  - {fileID: 11400000, guid: bdc38515922a3894ea011863bd5a764d, type: 2}
   - {fileID: 11400000, guid: 2afe47e586b22c84db9ca47949514275, type: 2}
-  - {fileID: 11400000, guid: 9043ad5cd7ddd53469a6dda59b14931e, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
@@ -58,36 +59,38 @@ MonoBehaviour:
       m_Id: c240ad881e496034084543f5616e6920
       m_ProfileName: Default
       m_Values:
+      - m_Id: a40054f582c8e4448b3195b597f1dddc
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+      - m_Id: b4ec1c7c03d12c647a84cef81498a3dc
+        m_Value: ServerData/[BuildTarget]
+      - m_Id: b50e3779f675ce246a59721b3f9987e5
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
       - m_Id: cc3397352fbfc6a459bf261a1ad32104
         m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
       - m_Id: f686c5124c17d784e8e68238832829a2
-        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
-      - m_Id: b50e3779f675ce246a59721b3f9987e5
-        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
-      - m_Id: b4ec1c7c03d12c647a84cef81498a3dc
         m_Value: ServerData/[BuildTarget]
-      - m_Id: a40054f582c8e4448b3195b597f1dddc
-        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
     m_ProfileEntryNames:
+    - m_Id: a40054f582c8e4448b3195b597f1dddc
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: b4ec1c7c03d12c647a84cef81498a3dc
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: b50e3779f675ce246a59721b3f9987e5
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
     - m_Id: cc3397352fbfc6a459bf261a1ad32104
       m_Name: BuildTarget
       m_InlineUsage: 0
     - m_Id: f686c5124c17d784e8e68238832829a2
       m_Name: Local.BuildPath
       m_InlineUsage: 0
-    - m_Id: b50e3779f675ce246a59721b3f9987e5
-      m_Name: Local.LoadPath
-      m_InlineUsage: 0
-    - m_Id: b4ec1c7c03d12c647a84cef81498a3dc
-      m_Name: Remote.BuildPath
-      m_InlineUsage: 0
-    - m_Id: a40054f582c8e4448b3195b597f1dddc
-      m_Name: Remote.LoadPath
-      m_InlineUsage: 0
     m_ProfileVersion: 1
   m_LabelTable:
     m_LabelNames:
     - default
+    - UISprite_UI
+    - ImageSprite_UI
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 2b2c0634a62ecd342bf4ca79b8cdb5f5, type: 2}

@@ -25,6 +25,7 @@ public class LoadDll : MonoBehaviour
         // Editor环境下，HotUpdate.dll.bytes已经被自动加载，不需要加载，重复加载反而会出问题。
 #if !UNITY_EDITOR
         Assembly hotUpdateAss = Assembly.Load(File.ReadAllBytes($"{Application.streamingAssetsPath}/Hotfix.dll.bytes"));
+        LoadMetadataForAOTAssemblies();
 #else
         // Editor下无需加载，直接查找获得HotUpdate程序集
         Assembly hotUpdateAss = System.AppDomain.CurrentDomain.GetAssemblies().First(a => a.GetName().Name == "Hotfix");
@@ -33,8 +34,6 @@ public class LoadDll : MonoBehaviour
             Debug.Log("find the Hotfix Assemblies");
         }
 #endif
-        
-        LoadMetadataForAOTAssemblies();
         var type = hotUpdateAss.GetType("TestHotfixType");
         object obj = Activator.CreateInstance(type);
         var method = type.GetMethod("Test");

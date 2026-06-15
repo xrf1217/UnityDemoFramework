@@ -22,13 +22,18 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ad889bcf43cca548b11ef739cbc00d8
+    m_Address: Assets/Res/Prefabs/Commons/TestAA1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1d536d0377e40e5468d743e96ebf9773
     m_Address: Assets/Res/Fonts/DENGB.TTF
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 2df4f69f3edf6644fac887fcdf278625
-    m_Address: Assets/Res/ImageSprite/bg2.png
+  - m_GUID: 48ca2821f2cd9a541851082324587e1a
+    m_Address: Assets/Res/UISprite/txt.prefab
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -37,8 +42,8 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8ef928bab85a5fd4d961fc9390aa702d
-    m_Address: Assets/Res/ImageSprite/bg3.png
+  - m_GUID: a5688486ec3ebdd4f96b2e10520f7123
+    m_Address: Assets/Res/Prefabs/Commons/TestAA.prefab
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -57,8 +62,8 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: eee15867b41993b48ad7b71e0098590e
-    m_Address: Assets/Res/ImageSprite/bg1.png
+  - m_GUID: f1253bb744996af46a6498e1f20f8129
+    m_Address: Assets/Res/Prefabs/testAA/TestAA.prefab
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

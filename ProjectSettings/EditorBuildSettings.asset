@@ -18,4 +18,5 @@ EditorBuildSettings:
     path: Assets/Scenes/Tset/TestHyBrid.unity
     guid: c89ce8d54b357ab478b57442c33ffc90
   m_configObjects:
+    addressableimportsettingslist: {fileID: 11400000, guid: c970b48dc183c8e4b8c3c79527f7356a, type: 2}
     com.unity.addressableassets: {fileID: 11400000, guid: 7e8732156a9b7474cbed53d8442f90d0, type: 2}

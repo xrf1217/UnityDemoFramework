@@ -5,15 +5,186 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d23b7e6-2f5f-4ef6-969a-91b881f2464c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Test/TestSampleObjPool.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Test/TestSampleObjPool.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/UI/ScrollView.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.UnityTest/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.UnityTest/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assembly-CSharp-Editor.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Assembly-CSharp-Editor.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assembly-CSharp.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Assembly-CSharp.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Tset/RedPointSystem.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Tset/RedPointSystem.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AddressableAssetSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AddressableAssetsData/AddressableAssetSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Default Local Group.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Default Local Group.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Packed Assets.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Packed Assets.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_BundledAssetGroupSchema.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_BundledAssetGroupSchema.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Packed Assets_BundledAssetGroupSchema.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Packed Assets_BundledAssetGroupSchema.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Packed Assets_ContentUpdateGroupSchema.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/AssetGroups/Schemas/Packed Assets_ContentUpdateGroupSchema.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/AddressableAssetsData/ProfileDataSourceSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/AddressableAssetsData/ProfileDataSourceSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/LoopScrollRect.Editor.asmdef" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/LoopScrollRect.Editor.asmdef.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/LoopScrollRectInspector.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/LoopScrollRectInspector.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/SGDefaultControls.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/SGDefaultControls.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/SGMenuOptions.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Editor/SGMenuOptions.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/Content.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/Content.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/LoopVerticalScrollRect.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/LoopVerticalScrollRect.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/ScrollCell.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/ScrollCell.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/ScrollToIndex.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/ScrollToIndex.gif.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo1.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo1.gif.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo2.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo2.gif.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo3.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Images/demo3.gif.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopHorizontalScrollRect.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopHorizontalScrollRect.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopHorizontalScrollRectMulti.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopHorizontalScrollRectMulti.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollDataSource.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollDataSource.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollMultiDataSource.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollMultiDataSource.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollPrefabSource.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollPrefabSource.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRect.Runtime.asmdef" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRect.Runtime.asmdef.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRect.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRect.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRectBase.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRectBase.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRectMulti.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollRectMulti.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollSizeHelper.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollSizeHelper.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollSizeUtils.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopScrollSizeUtils.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopVerticalScrollRect.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopVerticalScrollRect.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopVerticalScrollRectMulti.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Runtime/LoopVerticalScrollRectMulti.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoSceneSingle.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoSceneSingle.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene_MultiCell.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene_MultiCell.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene_MultiCellFullScreen.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/DemoScene_MultiCellFullScreen.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/HorizontalScroll_CustomSize.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/HorizontalScroll_CustomSize.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/HorizontalScroll_Grid.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/HorizontalScroll_Grid.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell1.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell1.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell2.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell2.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell3.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell3.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeA.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeA.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeB.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeB.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeC.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell4_TypeC.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeA.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeA.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeB.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeB.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeC.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/ScrollCell5_TypeC.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControlScene.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControlScene.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_Horizontal.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_Horizontal.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_HorizontalScroll_Grid.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_HorizontalScroll_Grid.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_Vertical.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_Vertical.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_VerticalScroll_Grid.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/UI_ControllData_VerticalScroll_Grid.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/VerticalScroll_CustomSize.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/VerticalScroll_CustomSize.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/VerticalScroll_Grid.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Prefabs/VerticalScroll_Grid.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/CustomListBank.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/CustomListBank.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/InitOnStart.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/InitOnStart.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/InitOnStartMulti.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/InitOnStartMulti.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/LoopListBankBase.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/LoopListBankBase.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback1.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback1.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback2.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback2.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback3.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback3.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallbackBase.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallbackBase.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback_Custom.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/ScrollIndexCallback_Custom.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/SizeHelper.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/SizeHelper.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/SizeHelper2.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/SizeHelper2.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/UI_ControlData.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/UI_ControlData.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/UI_ControlScene.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Scripts/UI_ControlScene.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Sprite.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Sprite/Light_Frame.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Import/LoopScrollRect/Samples/Demo/Sprite/Light_Frame.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/GeneralDrawerConfig.asset.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/GeneralDrawerConfig.asset.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/InspectorConfig.asset.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/InspectorConfig.asset.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/OdinModuleConfig.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/OdinModuleConfig.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/OdinModuleConfig.asset.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/OdinModuleConfig.asset.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/TypeRegistryUserConfig.asset.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Editor/TypeRegistryUserConfig.asset.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Resources.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Resources/Sirenix.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Resources/Sirenix/GlobalSerializationConfig.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Config/Resources/Sirenix/GlobalSerializationConfig.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Modules/Unity.Addressables.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Modules/Unity.Addressables.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Modules/Unity.Addressables/manifest.txt.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Plugins/Sirenix/Odin Inspector/Modules/Unity.Addressables/manifest.txt.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg1.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg1.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg2.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg2.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg3.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Res/ImageSprite/bg3.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/Prefabs/Commons/txt.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/Prefabs/Commons/txt.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Res/SpriteAtlas/Fishs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Tset/TestHyBrid.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Tset/TestHyBrid.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DebugTools/GCMonitorPlus.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DebugTools/GCMonitorPlus.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/LoadDLL.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/LoadDLL.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/Hotfix.asmdef" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/Hotfix.asmdef" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/TestHotfix.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/TestHotfix.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/TestHotfixType.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/HotfixTest/TestHotfix/TestHotfixType.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DOTween.Modules.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/DOTween.Modules.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/InputManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/InputManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/VFXManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/VFXManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sirenix.OdinInspector.Modules.Unity.Addressables.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Sirenix.OdinInspector.Modules.Unity.Addressables.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UnityTest.sln" beforeDir="false" afterPath="$PROJECT_DIR$/UnityTest.sln" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-2022.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-2022.dwlt" afterDir="false" />
@@ -28,20 +199,24 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/1260012a25b8477b8f98f55943a8218dd400/85/3c58dfa1/NavMeshAgent.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/31c98fd5b57049059bcc8967ad78980a961400/f0/f432deee/AssetPostprocessor.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/08/8d7ac619/Func`2.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/0c/95eaaef0/ISerializable.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/d8/df88ea71/IList`1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/f3/bd342dea/Func`1.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/f5/adbc2891/ICustomAttributeProvider.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/618eed7f9def4664bfe82250c6328d68176800/20/e528a991/Component.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/618eed7f9def4664bfe82250c6328d68176800/21/135cabfb/UnitySynchronizationContext.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/618eed7f9def4664bfe82250c6328d68176800/36/ae983972/UnityAction`1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/618eed7f9def4664bfe82250c6328d68176800/6d/6f9afd69/Color.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/618eed7f9def4664bfe82250c6328d68176800/7d/e0cadacb/Transform.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/8cdc7e7e8a17404287a8b220eb9eec72177a00/62/b5683f6e/Object.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/de920293e401402ab375ad8a2e1b19da46ac00/17/defb08e8/Func`2.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/de920293e401402ab375ad8a2e1b19da46ac00/5b/f742af57/List`1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/de920293e401402ab375ad8a2e1b19da46ac00/9d/998b886e/Dictionary`2.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/3ea01e77be99618395f448b16bd7cc2bd4248bd9e5d8474964b2d97f39c5d74/System.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@1.0.0/Runtime/EventSystem/EventInterfaces.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.visualscripting@1.8.0/Runtime/VisualScripting.Flow/Framework/This.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/da6a1787df247a0274ec8fc4840f41df092ee13874f55f87a9db568acab1bd2/System.Reflection.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/../../../Install/Editor/Install/2022.3.62f3c1/Editor/Data/CGIncludes/UnityCG.cginc" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -57,7 +232,7 @@
     &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;XThreadsFramesViewSplitterKey&quot;: &quot;0.44214877&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -75,8 +250,16 @@
   }
 }</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+    <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="$PROJECT_DIR$/../../Build/UnityTest\UnityTest.exe" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="E:\Unity\Item\Build\UnityTest" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="E:\Unity\Install\Editor\Install\2022.3.55f1c1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="E:\Unity\Install\Editor\Install\2022.3.62f3c1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-projectPath E:\Unity\Item\MyTemplate\UnityTest -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="E:\Unity\Item\MyTemplate\UnityTest" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -84,7 +267,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="E:\Unity\Install\Editor\Install\2022.3.55f1c1\Editor\Unity.exe" />
+      <option name="EXE_PATH" value="E:\Unity\Install\Editor\Install\2022.3.62f3c1\Editor\Unity.exe" />
       <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath E:\Unity\Item\MyTemplate\UnityTest -testResults Logs/results.xml -testPlatform EditMode -debugCodeOptimization" />
       <option name="WORKING_DIRECTORY" value="E:\Unity\Item\MyTemplate\UnityTest" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -128,6 +311,8 @@
       <workItem from="1761298991001" duration="8665000" />
       <workItem from="1761381359952" duration="37000" />
       <workItem from="1761381425266" duration="3853000" />
+      <workItem from="1775395982359" duration="5439000" />
+      <workItem from="1777706198556" duration="2911000" />
     </task>
     <servers />
   </component>
